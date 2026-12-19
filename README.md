@@ -85,4 +85,4 @@ python run_queries.py
 
 ## Author
 **[sahil misal]** | Data Analytics Intern, DecodeLabs (Batch 2026)
-[LinkedIn]((https://www.linkedin.com/in/sahilmisal/)) | [GitHub](https://github.com/sahilmisal091/)
+[LinkedIn](https://www.linkedin.com/in/sahilmisal/) | [GitHub](https://github.com/sahilmisal091/)
