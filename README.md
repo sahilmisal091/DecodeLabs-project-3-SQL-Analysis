@@ -84,5 +84,5 @@ python run_queries.py
 - `SUM` and `AVG` ignore NULLs, `COUNT(*)` counts every row.
 
 ## Author
-**[Your Name]** | Data Analytics Intern, DecodeLabs (Batch 2026)
-[LinkedIn](https://www.linkedin.com/in/your-profile) | [GitHub](https://github.com/your-username)
+**[sahil misal]** | Data Analytics Intern, DecodeLabs (Batch 2026)
+[LinkedIn]((https://www.linkedin.com/in/sahilmisal/)) | [GitHub](https://github.com/sahilmisal091/)
