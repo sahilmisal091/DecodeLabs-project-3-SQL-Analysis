@@ -1,0 +1,6 @@
+PaymentMethod,orders,avg_order_value,revenue
+Credit Card,234,1127.55,263847.63
+Gift Card,230,1070.97,246323.92
+Cash,246,1056.04,259786.29
+Online,258,1017.22,262442.94
+Debit Card,232,1001.56,232361.18

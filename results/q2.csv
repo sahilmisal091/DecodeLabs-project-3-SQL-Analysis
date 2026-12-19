@@ -1,0 +1,6 @@
+OrderID,Date,Product,Quantity,UnitPrice,OrderStatus,TotalPrice
+ORD200000,2023-01-04,Monitor,5,570.62,Shipped,2853.1
+ORD200001,2024-08-23,Phone,2,151.35,Shipped,302.7
+ORD200002,2024-02-27,Tablet,5,550.68,Cancelled,2753.4
+ORD200003,2023-10-15,Chair,1,273.19,Returned,273.19
+ORD200004,2025-05-08,Printer,4,626.01,Delivered,2504.04
